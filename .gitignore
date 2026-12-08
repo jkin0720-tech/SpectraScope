@@ -1,0 +1,40 @@
+# ---- 构建产物 ----
+/build/
+/out/
+/CMakeUserPresets.json
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# ---- 发布包（编译好的 exe + Qt 运行库，走 GitHub Release，不进 git）----
+/SpectraScope/
+/App.zip
+*.rar
+*.7z
+
+# ---- 大型 / 可再生的测试数据 ----
+# iridium_demo 是 tools/gen_iridium.py 生成的 192 MB 合成 IQ，
+# 超过 GitHub 单文件 100 MB 限制，不入库；小样本见 samples/ 与 testdata/。
+/testdata/iridium_demo.sigmf-data
+
+# ---- 临时文件 ----
+/test_tmp_*
+*.tmp
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ---- 本地 IDE / 工具配置 ----
+.vscode/
+.idea/
+.workbuddy/

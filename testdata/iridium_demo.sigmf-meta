@@ -1,0 +1,2533 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 2000000,
+    "core:version": "1.0.0",
+    "core:recorder": "SpectraScope synthetic generator",
+    "core:num_channels": 1,
+    "core:description": "SYNTHETIC Iridium-like downlink (Ring Alert ch7 + Primary Message ch11 + duplex bursts). Physics per public literature; NOT a real capture.",
+    "core:hw": "synthetic"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 1626270833,
+      "core:datetime": "2026-12-05T14:50:00Z"
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 153859,
+      "core:sample_count": 23920,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 60523,
+      "core:sample_count": 16880,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 22426,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 300588,
+      "core:sample_count": 36880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 276175,
+      "core:sample_count": 29280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 282591,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 409261,
+      "core:sample_count": 23840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 471095,
+      "core:sample_count": 32720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 619231,
+      "core:sample_count": 18480,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 643434,
+      "core:sample_count": 20640,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 656027,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 790449,
+      "core:sample_count": 22080,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 877901,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1041898,
+      "core:sample_count": 35360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1018160,
+      "core:sample_count": 38560,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1057697,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1026574,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1149931,
+      "core:sample_count": 23360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1123447,
+      "core:sample_count": 30160,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1237540,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1312254,
+      "core:sample_count": 22560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1504578,
+      "core:sample_count": 18080,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1546163,
+      "core:sample_count": 31520,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1467913,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1674160,
+      "core:sample_count": 28000,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1648524,
+      "core:sample_count": 25040,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1752677,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1919075,
+      "core:sample_count": 17680,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 1882528,
+      "core:sample_count": 37920,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1861918,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 1923440,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 2003087,
+      "core:sample_count": 16160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 2134874,
+      "core:sample_count": 14320,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 1998950,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 2302655,
+      "core:sample_count": 32720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 2347890,
+      "core:sample_count": 28080,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 2423306,
+      "core:sample_count": 37920,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 2496448,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 2528330,
+      "core:sample_count": 36480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 2591971,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 2785631,
+      "core:sample_count": 19920,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 2814365,
+      "core:sample_count": 39280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 2796273,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 2939505,
+      "core:sample_count": 28640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 2941919,
+      "core:sample_count": 30480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 2889105,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 3065508,
+      "core:sample_count": 23520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 3121817,
+      "core:sample_count": 15520,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 3310616,
+      "core:sample_count": 19360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 3353027,
+      "core:sample_count": 30720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 3542555,
+      "core:sample_count": 30160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 3521761,
+      "core:sample_count": 32720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 3731389,
+      "core:sample_count": 35440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 3724943,
+      "core:sample_count": 32800,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 3751492,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 3787083,
+      "core:sample_count": 22960,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 3809608,
+      "core:sample_count": 17360,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 3837490,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 3966117,
+      "core:sample_count": 35760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 4100255,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 4185435,
+      "core:sample_count": 38640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 4205767,
+      "core:sample_count": 37200,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 4330119,
+      "core:sample_count": 20960,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 4365517,
+      "core:sample_count": 34960,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 4439024,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 4617046,
+      "core:sample_count": 19920,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 4603872,
+      "core:sample_count": 36480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 4604663,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 4761590,
+      "core:sample_count": 29360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 4727655,
+      "core:sample_count": 23440,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 4767116,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 4891143,
+      "core:sample_count": 31760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 4885406,
+      "core:sample_count": 19920,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5131957,
+      "core:sample_count": 26320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5083710,
+      "core:sample_count": 34000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5134126,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5113608,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5146181,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5324132,
+      "core:sample_count": 30880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5301727,
+      "core:sample_count": 17600,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5243302,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5517968,
+      "core:sample_count": 23440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5506411,
+      "core:sample_count": 24480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5401355,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5684264,
+      "core:sample_count": 29760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5716491,
+      "core:sample_count": 26000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5706701,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5626418,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5861659,
+      "core:sample_count": 19520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5881448,
+      "core:sample_count": 37920,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 5823076,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 5967527,
+      "core:sample_count": 23760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 5981853,
+      "core:sample_count": 31360,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 6263719,
+      "core:sample_count": 26320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 6162595,
+      "core:sample_count": 37840,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 6446087,
+      "core:sample_count": 22880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 6312958,
+      "core:sample_count": 18480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 6439739,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6555492,
+      "core:sample_count": 35440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 6547113,
+      "core:sample_count": 39120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 6575002,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6620542,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6804460,
+      "core:sample_count": 13760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 6749984,
+      "core:sample_count": 13600,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 6766233,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6673204,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6941462,
+      "core:sample_count": 33120,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 6913876,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6855278,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 6988066,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 7146685,
+      "core:sample_count": 36320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 7056476,
+      "core:sample_count": 22480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7246540,
+      "core:sample_count": 28720,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 7332249,
+      "core:sample_count": 15840,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7209806,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 7257089,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 7502998,
+      "core:sample_count": 33600,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 7444451,
+      "core:sample_count": 23120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7528614,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 7522297,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 7603192,
+      "core:sample_count": 35200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 7624347,
+      "core:sample_count": 29440,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7825272,
+      "core:sample_count": 36480,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 7808252,
+      "core:sample_count": 19120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7900561,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8056390,
+      "core:sample_count": 35440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 8054727,
+      "core:sample_count": 22960,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 7930569,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8230232,
+      "core:sample_count": 31680,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 8259213,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8241796,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8359767,
+      "core:sample_count": 23280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 8280094,
+      "core:sample_count": 24320,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 8304182,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8419182,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 8601078,
+      "core:sample_count": 36320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 8517854,
+      "core:sample_count": 35200,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 8791078,
+      "core:sample_count": 24560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 8959396,
+      "core:sample_count": 21520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 8934496,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 9047363,
+      "core:sample_count": 24800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 9116392,
+      "core:sample_count": 20160,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 9139546,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 9207844,
+      "core:sample_count": 23440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 9304461,
+      "core:sample_count": 21120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 9206640,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 9522977,
+      "core:sample_count": 15360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 9641368,
+      "core:sample_count": 20720,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 9625036,
+      "core:sample_count": 19760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 9729343,
+      "core:sample_count": 25200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 9789790,
+      "core:sample_count": 38080,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 9769636,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 10017970,
+      "core:sample_count": 16160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10005287,
+      "core:sample_count": 32480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 10160989,
+      "core:sample_count": 24880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10100627,
+      "core:sample_count": 30560,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 10344269,
+      "core:sample_count": 31760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10304891,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 10589881,
+      "core:sample_count": 17680,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10483950,
+      "core:sample_count": 13760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 10536315,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 10537471,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 10644025,
+      "core:sample_count": 34160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10624865,
+      "core:sample_count": 14000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 10777465,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 10912350,
+      "core:sample_count": 17760,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 10845044,
+      "core:sample_count": 31760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 10960474,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11102445,
+      "core:sample_count": 36320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 11108734,
+      "core:sample_count": 19760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 11115953,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11126030,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11222533,
+      "core:sample_count": 34160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 11186125,
+      "core:sample_count": 24320,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 11315164,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11426713,
+      "core:sample_count": 39520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 11450149,
+      "core:sample_count": 38800,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 11589479,
+      "core:sample_count": 21440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 11524759,
+      "core:sample_count": 40480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 11596927,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11532215,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11777107,
+      "core:sample_count": 25200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 11711126,
+      "core:sample_count": 31120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 11837770,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 11914800,
+      "core:sample_count": 37360,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12037748,
+      "core:sample_count": 16000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12193471,
+      "core:sample_count": 32560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12133303,
+      "core:sample_count": 28480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12065296,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 12267145,
+      "core:sample_count": 40000,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12240554,
+      "core:sample_count": 15680,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12462602,
+      "core:sample_count": 35840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12474059,
+      "core:sample_count": 20720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12514416,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 12493056,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 12550900,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 12661632,
+      "core:sample_count": 17200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12736896,
+      "core:sample_count": 32480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12647443,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 12828828,
+      "core:sample_count": 30800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 12887145,
+      "core:sample_count": 29920,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 12875617,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 13094695,
+      "core:sample_count": 20160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13047685,
+      "core:sample_count": 18400,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 13257080,
+      "core:sample_count": 32320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13287964,
+      "core:sample_count": 31040,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 13264721,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 13370754,
+      "core:sample_count": 29680,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13592251,
+      "core:sample_count": 37680,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13591745,
+      "core:sample_count": 39600,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 13704086,
+      "core:sample_count": 13280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13795659,
+      "core:sample_count": 16880,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 13780727,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 13868076,
+      "core:sample_count": 17120,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 13927854,
+      "core:sample_count": 28000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 13925411,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 13990480,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 14110140,
+      "core:sample_count": 30320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 14044135,
+      "core:sample_count": 28640,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 14190958,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 14232847,
+      "core:sample_count": 13520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 14361083,
+      "core:sample_count": 20240,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 14352879,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 14491990,
+      "core:sample_count": 18800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 14404616,
+      "core:sample_count": 32240,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 14658491,
+      "core:sample_count": 23280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 14684336,
+      "core:sample_count": 30880,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 14697287,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 14849437,
+      "core:sample_count": 32480,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 14830439,
+      "core:sample_count": 33520,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15065996,
+      "core:sample_count": 22080,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15026611,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 15191336,
+      "core:sample_count": 26640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15252720,
+      "core:sample_count": 23040,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15319040,
+      "core:sample_count": 29280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15342417,
+      "core:sample_count": 30800,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15445032,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 15539572,
+      "core:sample_count": 16320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15491414,
+      "core:sample_count": 28160,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15537495,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 15767380,
+      "core:sample_count": 13440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15737476,
+      "core:sample_count": 34640,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15743341,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 15892747,
+      "core:sample_count": 31440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 15942090,
+      "core:sample_count": 37200,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 15992218,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 16080364,
+      "core:sample_count": 32880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16124463,
+      "core:sample_count": 33360,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 16028415,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 16136390,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 16222587,
+      "core:sample_count": 32800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16226374,
+      "core:sample_count": 17440,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 16361755,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 16463163,
+      "core:sample_count": 21840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16468755,
+      "core:sample_count": 36240,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 16637203,
+      "core:sample_count": 37840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16608153,
+      "core:sample_count": 25600,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 16757401,
+      "core:sample_count": 19440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16835013,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 17057961,
+      "core:sample_count": 28640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 16982685,
+      "core:sample_count": 18720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 17147109,
+      "core:sample_count": 29040,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 17130004,
+      "core:sample_count": 31280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 17230793,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 17262675,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 17296417,
+      "core:sample_count": 34640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 17478234,
+      "core:sample_count": 36800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 17532529,
+      "core:sample_count": 29120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 17773921,
+      "core:sample_count": 38320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 17693984,
+      "core:sample_count": 15680,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 17794857,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 17914927,
+      "core:sample_count": 36400,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 17882835,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 18062962,
+      "core:sample_count": 37280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18014480,
+      "core:sample_count": 18160,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 18328140,
+      "core:sample_count": 19600,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18187622,
+      "core:sample_count": 27360,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 18503203,
+      "core:sample_count": 32880,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18618539,
+      "core:sample_count": 23840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18692603,
+      "core:sample_count": 19600,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 18834200,
+      "core:sample_count": 13120,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18807337,
+      "core:sample_count": 31280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 19044823,
+      "core:sample_count": 20160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 18927043,
+      "core:sample_count": 23200,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 19140563,
+      "core:sample_count": 27120,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 19214931,
+      "core:sample_count": 31760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 19213323,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19404980,
+      "core:sample_count": 20560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 19285602,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19554315,
+      "core:sample_count": 18160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 19576747,
+      "core:sample_count": 40320,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 19473842,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19673299,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19673420,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19908929,
+      "core:sample_count": 32480,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 19803111,
+      "core:sample_count": 20160,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20043519,
+      "core:sample_count": 38560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20039123,
+      "core:sample_count": 15120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 19989963,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 19986153,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 20237364,
+      "core:sample_count": 28320,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20261494,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20232441,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 20412991,
+      "core:sample_count": 29840,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20397728,
+      "core:sample_count": 35840,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20373040,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 20624623,
+      "core:sample_count": 18240,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20647044,
+      "core:sample_count": 35280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20783538,
+      "core:sample_count": 31920,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20844721,
+      "core:sample_count": 33440,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20834966,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 20913697,
+      "core:sample_count": 21280,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 20906918,
+      "core:sample_count": 38000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 20944302,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 21174314,
+      "core:sample_count": 25520,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 21183874,
+      "core:sample_count": 28480,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21153136,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 21196107,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 21288465,
+      "core:sample_count": 14800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 21258081,
+      "core:sample_count": 31280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21509364,
+      "core:sample_count": 22640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 21421880,
+      "core:sample_count": 29360,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21457207,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 21627703,
+      "core:sample_count": 22800,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 21667508,
+      "core:sample_count": 38800,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21630741,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 21900420,
+      "core:sample_count": 21440,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 21847691,
+      "core:sample_count": 36640,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21964952,
+      "core:sample_count": 22640,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 22103778,
+      "core:sample_count": 22960,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 21991473,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22031363,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22159173,
+      "core:sample_count": 17040,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 22182155,
+      "core:sample_count": 25120,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 22191355,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22436232,
+      "core:sample_count": 24160,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 22377843,
+      "core:sample_count": 38720,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 22372573,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22525700,
+      "core:sample_count": 17200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 22548268,
+      "core:sample_count": 27760,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 22521987,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22625916,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625590333.0,
+      "core:freq_upper_edge": 1625615333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22584236,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22834310,
+      "core:sample_count": 20240,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 22785803,
+      "core:sample_count": 16960,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 22816598,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 22996039,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 23169204,
+      "core:sample_count": 18560,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 23131291,
+      "core:sample_count": 22000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 23369573,
+      "core:sample_count": 27600,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 23365733,
+      "core:sample_count": 32240,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 23469482,
+      "core:sample_count": 29200,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 23423564,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 23499057,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 23665031,
+      "core:sample_count": 34000,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 23705947,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1626791333.0,
+      "core:freq_upper_edge": 1626816333.0,
+      "core:label": "duplex"
+    },
+    {
+      "core:sample_start": 23782827,
+      "core:sample_count": 18000,
+      "core:freq_lower_edge": 1626258333.0,
+      "core:freq_upper_edge": 1626283333.0,
+      "core:label": "Ring Alert ch7"
+    },
+    {
+      "core:sample_start": 23777584,
+      "core:sample_count": 13280,
+      "core:freq_lower_edge": 1626424999.67,
+      "core:freq_upper_edge": 1626449999.67,
+      "core:label": "Primary Message ch11"
+    },
+    {
+      "core:sample_start": 23785266,
+      "core:sample_count": 16480,
+      "core:freq_lower_edge": 1625924999.67,
+      "core:freq_upper_edge": 1625949999.67,
+      "core:label": "duplex"
+    }
+  ]
+}

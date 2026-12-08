@@ -1,0 +1,24 @@
+# 仓库内统一 LF；Windows 检出也保持 LF
+* text=auto eol=lf
+
+# 脚本必须 LF（CRLF 会让 Git Bash 报 "\r: command not found"）
+*.sh           text eol=lf
+*.py           text eol=lf
+*.cmake        text eol=lf
+CMakeLists.txt text eol=lf
+
+# PowerShell 脚本按 Windows 习惯用 CRLF
+*.ps1          text eol=crlf
+
+# 二进制：禁止任何换行转换（IQ 数据一旦被改写即损坏）
+*.sigmf-data   binary
+*.ci16         binary
+*.wav          binary
+*.raw          binary
+*.png          binary
+*.jpg          binary
+*.pdf          binary
+*.docx         binary
+*.zip          binary
+*.dll          binary
+*.exe          binary
